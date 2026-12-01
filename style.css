@@ -125,28 +125,6 @@ body {
   color: #525252;
 }
 
-/* avis affiché quand la page est ouverte en file:// (la carte ne peut pas s'y charger) */
-
-.avis-file {
-  position: fixed;
-  inset: 0;
-  z-index: 10;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 24px;
-  background: #ffffff;
-  font-size: 15px;
-  line-height: 1.7;
-  text-align: center;
-}
-
-.avis-file code {
-  background: #f0f0f0;
-  padding: 1px 5px;
-  border-radius: 4px;
-}
-
 .maplibregl-popup-content {
   font-size: 13px;
   padding: 10px 12px;
