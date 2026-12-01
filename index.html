@@ -47,6 +47,21 @@
     </p>
   </aside>
 
+  <script>
+    // Ouverte en file://, la page ne peut pas fonctionner : Firefox bloque le chargement
+    // des modules ES (main.js ne s'exécute pas) et la lecture du fichier PMTiles local.
+    // Un script classique, lui, s'exécute : on affiche un avis au lieu d'une carte blanche.
+    if (location.protocol === "file:") {
+      const avis = document.createElement("div");
+      avis.className = "avis-file";
+      avis.innerHTML = "<p><strong>Carte non chargée.</strong> En <code>file://</code>, Firefox bloque "
+        + "les modules JavaScript et la lecture des données locales : la carte resterait blanche.<br>"
+        + "Lancez le serveur local — <code>python3 serveur.py 5000</code> dans le dossier du projet — "
+        + "puis ouvrez <code>http://localhost:5000/</code>.</p>";
+      document.body.appendChild(avis);
+    }
+  </script>
+
   <script type="module" src="main.js"></script>
 </body>
 </html>
