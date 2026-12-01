@@ -49,6 +49,7 @@ En local : `python3 serveur.py 5000`, puis ouvrir `http://localhost:5000/`.
 3. La sélection « toute intersection > 0 » incluait des communes qui ne touchent pas réellement le Parc (artefacts de généralisation) : sélection au seuil de 1 % sur le tracé précis.
 4. `python -m http.server` ne répond pas aux plages (PMTiles illisible) : utilisation de `serveur.py`.
 5. Le PMTiles ne se lisait pas au premier essai : régénéré avec `-preserve_fid` (sans identifiant, pas de survol possible).
+6. Sur écran étroit (< 640 px), `main.js` plantait sur `getElementById("legende")` (élément inexistant) avant `map.on("load")` : aucune couche de données n'était ajoutée. Bloc supprimé.
 
 ## Sources
 

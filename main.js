@@ -17,11 +17,6 @@ map.addControl(new maplibregl.NavigationControl(), "top-left"); // zoom et bouss
 map.addControl(new maplibregl.ScaleControl(), "bottom-left"); // échelle
 window.map = map; // la carte, accessible depuis la console
 
-// Sur téléphone, la légende est repliée à l'ouverture : la carte se lit d'abord
-if (window.innerWidth < 640) {
-  document.getElementById("legende").removeAttribute("open");
-}
-
 // Mentions de crédit des données du PMTiles, posées sur la source (une seule fois)
 const CREDITS = "Communes : IGN, ADMIN EXPRESS ; population : INSEE (2022) ; "
   + "cœur et aire d'adhésion : DREAL Nouvelle-Aquitaine";
